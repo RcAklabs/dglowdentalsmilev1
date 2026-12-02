@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Dental Tatiana Campaña",
+  "description": "Sitio web oficial de la Clínica Odontológica Tatiana Campaña",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
